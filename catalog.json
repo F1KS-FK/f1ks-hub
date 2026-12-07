@@ -1,6 +1,19 @@
 {
   "format": 1,
-  "hub": {},
+  "hub": {
+    "windows": {
+      "version": "1.0.0",
+      "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/v1.0.0/F1KS-Hub-Windows-1.0.0-setup.exe",
+      "size": 4080893,
+      "sha256": "e1b6b31c05f42b4a2fa122919557902c84724b86e78291dda4c8f74ccee59b50"
+    },
+    "android": {
+      "version": "1.0.0",
+      "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/v1.0.0/F1KS-Hub-Android-1.0.0.apk",
+      "size": 706335,
+      "sha256": "fd4551f24a3b58502df3e7c2079aa50ee5294154102a4ad6644738243bd21b55"
+    }
+  },
   "apps": [
     {
       "id": "shadow",
