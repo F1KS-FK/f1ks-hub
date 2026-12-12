@@ -84,10 +84,10 @@
         "folder": "PC Check",
         "script": "install.ps1",
         "shortcut": "PC Check.lnk",
-        "version": "1.0.1",
-        "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/pccheck-1.0.1/PC-Check-Windows-1.0.1.zip",
-        "size": 74758,
-        "sha256": "c0d95307a0eaa7f62115ae0c624e91d28b242f6cdd53e24df6e346207cee238a"
+        "version": "1.1.0",
+        "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/pccheck-1.1.0/PC-Check-Windows-1.1.0.zip",
+        "size": 83462,
+        "sha256": "606eb596cbf5ffe36ea406bb1d885882272d271432e76f249f3ece711fe71e4e"
       }
     }
   ]
