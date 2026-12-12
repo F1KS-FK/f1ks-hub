@@ -12,7 +12,7 @@
 | Shadow System | да | да |
 | Glyphix | да | нет |
 | GifGrab | да | нет |
-| PC Check | да | нет |
+| Pulsix | да | нет |
 
 ## Если Windows не даёт запустить
 
