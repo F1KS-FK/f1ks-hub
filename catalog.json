@@ -84,10 +84,10 @@
         "folder": "Pulsix",
         "script": "install.ps1",
         "shortcut": "Pulsix.lnk",
-        "version": "1.4.0",
-        "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/pulsix-1.4.0/Pulsix-Windows-1.4.0.zip",
-        "size": 151819,
-        "sha256": "ec4c2621bb02a25feb71995277f17936fee63b28a3714e4e8244e624ddcc51ac"
+        "version": "1.4.1",
+        "url": "https://github.com/F1KS-FK/f1ks-hub/releases/download/pulsix-1.4.1/Pulsix-Windows-1.4.1.zip",
+        "size": 168130,
+        "sha256": "a80344df0bff4e29e6eb963109f4173394182c15de722c7ab24f019e29d5ac5f"
       }
     }
   ]
