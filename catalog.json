@@ -27,10 +27,10 @@
         ],
         "registry": "Shadow System",
         "shortcut": "Shadow System.lnk",
-        "version": "1.0.1",
-        "url": "https://github.com/F1KS-FK/shadow-system-app/releases/download/v1.0.1/ShadowSystem-Windows-1.0.1-setup.exe",
-        "size": 3144442,
-        "sha256": "10fbe25e5cbec2d96d51d6fbef35f8655737ee46811dd7b77a57c5f180600551"
+        "version": "1.0.2",
+        "url": "https://github.com/F1KS-FK/shadow-system-app/releases/download/v1.0.2/ShadowSystem-Windows-1.0.2-setup.exe",
+        "size": 3287734,
+        "sha256": "e1f0cb94ab032de1f64b584e2c6c4ed414639088e540aa62480d25fdf5ceb77b"
       },
       "android": {
         "package": "space.shadowsystem.app",
